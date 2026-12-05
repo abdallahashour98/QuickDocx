@@ -1,14 +1,14 @@
 {
-  "latestVersion": "1.0.4",
-  "latestVersionCode": 5,
-  "releaseDate": "2026-11-16",
-  "releaseNotes": "• تنظيف واجهة محرر الفاتورة وحصر تعديل مقاسات الهيدر والفوتر داخل شاشة المعاينة فقط (Preview)\n• تحسينات إضافية على استقرار وسرعة تنزيل التحديثات المباشرة واستئناف التحميل",
+  "latestVersion": "1.0.5",
+  "latestVersionCode": 6,
+  "releaseDate": "2026-12-05",
+  "releaseNotes": "• إضافة قوالب البرامج السياحية (نايل كروز 4 أيام، نايل كروز 5 أيام، وسفاري Golden Sands) مع تعديل كامل البيانات والمعاينة الحية وتصدير Word/PDF\n• استخراج شعار وفوتر EGY VACATIONS وتحسين دقة وجودة جميع الشعارات والفوترات\n• دعم تعدد الصفحات في PDF، وميزة إعادة فتح السجلات المحفوظة للتعديل في المحرر، وتقليل حجم التطبيق",
   "fullApk": {
-    "fileName": "QuickDocx_v1.0.4.apk",
-    "url": "https://github.com/abdallahashour98/QuickDocx/releases/download/v1.0.4/QuickDocx_v1.0.4.apk",
-    "mirrorUrl": "https://ghproxy.net/https://github.com/abdallahashour98/QuickDocx/releases/download/v1.0.4/QuickDocx_v1.0.4.apk",
-    "sizeBytes": 22806986,
-    "sizeFormatted": "21.75 MB",
-    "sha256": "eabff46c89bca336150d1d6fcb794ee0378f5d3e4ba5ef05d8931bce4b0968f2"
+    "fileName": "QuickDocx_v1.0.5.apk",
+    "url": "https://github.com/abdallahashour98/QuickDocx/releases/download/v1.0.5/QuickDocx_v1.0.5.apk",
+    "mirrorUrl": "https://ghproxy.net/https://github.com/abdallahashour98/QuickDocx/releases/download/v1.0.5/QuickDocx_v1.0.5.apk",
+    "sizeBytes": 20131060,
+    "sizeFormatted": "19.20 MB",
+    "sha256": "7a2d37ab01bec07926fb04aa8031d817503d414d92fa361c9ad7d0d1859b235f"
   }
 }
